@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="University Helper SA gives South African learners simple guidance on APS, university applications and bursaries.">
+  <title>University Helper SA | Make your next step clear</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="nav-wrap">
+      <a class="brand" href="#home" aria-label="University Helper SA home">
+        <span class="brand-mark">UH</span>
+        <span>University Helper <b>SA</b></span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav">Menu</button>
+      <nav id="mainNav" aria-label="Main navigation">
+        <a href="#aps">APS Calculator</a>
+        <a href="#bursaries">Bursaries</a>
+        <a href="#universities">Universities</a>
+        <a href="#applications">Application Help</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="eyebrow">YOUR NEXT STEP STARTS HERE</p>
+        <h1>University applications, <span>made simpler.</span></h1>
+        <p class="hero-copy">Understand your APS, explore universities and learn where to look for funding — explained in clear, simple language.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#aps">Calculate my APS</a>
+          <a class="btn btn-secondary" href="#applications">How applications work</a>
+        </div>
+        <p class="small-note">Free student guidance. Always confirm admission and funding details with the official institution.</p>
+      </div>
+      <div class="hero-panel" aria-label="What you can do here">
+        <div class="panel-top"><span class="dot"></span><span>YOUR STUDENT TOOLKIT</span></div>
+        <div class="tool-line"><span class="tool-icon">01</span><div><b>Check your APS</b><small>Get a quick estimate from your marks.</small></div></div>
+        <div class="tool-line"><span class="tool-icon">02</span><div><b>Explore universities</b><small>Find official application websites.</small></div></div>
+        <div class="tool-line"><span class="tool-icon">03</span><div><b>Look for funding</b><small>Know what to prepare before applying.</small></div></div>
+      </div>
+    </section>
+
+    <section class="quick-links" aria-label="Main tools">
+      <a href="#aps"><span>🧮</span><b>APS Calculator</b><small>Estimate your points</small></a>
+      <a href="#bursaries"><span>🎓</span><b>Find Bursaries</b><small>Prepare for funding</small></a>
+      <a href="#universities"><span>🏫</span><b>University Guides</b><small>Visit official websites</small></a>
+      <a href="#applications"><span>📝</span><b>Application Help</b><small>Know the steps</small></a>
+    </section>
+
+    <section class="section calculator-section" id="aps">
+      <div class="section-heading">
+        <p class="eyebrow">01 / KNOW YOUR POINTS</p>
+        <h2>APS Calculator</h2>
+        <p>Enter your subject percentages to get a general APS estimate using a common 7-point scale.</p>
+      </div>
+      <div class="calculator-card">
+        <div class="calc-instructions">
+          <h3>Enter your marks</h3>
+          <p>Use your final subject percentages. Add up to 7 subjects. Life Orientation is excluded from this estimate.</p>
+          <div class="scale-box">
+            <b>Points scale used</b>
+            <div class="scale-grid">
+              <span>80–100% <b>7</b></span><span>70–79% <b>6</b></span>
+              <span>60–69% <b>5</b></span><span>50–59% <b>4</b></span>
+              <span>40–49% <b>3</b></span><span>30–39% <b>2</b></span>
+              <span>0–29% <b>1</b></span>
+            </div>
+          </div>
+        </div>
+        <div class="calc-form">
+          <div id="subjects" class="subjects">
+            <label class="subject-row"><span>Subject 1</span><input type="number" min="0" max="100" inputmode="numeric" placeholder="e.g. 78" aria-label="Subject 1 percentage"></label>
+            <label class="subject-row"><span>Subject 2</span><input type="number" min="0" max="100" inputmode="numeric" placeholder="e.g. 65" aria-label="Subject 2 percentage"></label>
+            <label class="subject-row"><span>Subject 3</span><input type="number" min="0" max="100" inputmode="numeric" placeholder="e.g. 72" aria-label="Subject 3 percentage"></label>
+            <label class="subject-row"><span>Subject 4</span><input type="number" min="0" max="100" inputmode="numeric" placeholder="e.g. 59" aria-label="Subject 4 percentage"></label>
+            <label class="subject-row"><span>Subject 5</span><input type="number" min="0" max="100" inputmode="numeric" placeholder="e.g. 81" aria-label="Subject 5 percentage"></label>
+            <label class="subject-row"><span>Subject 6</span><input type="number" min="0" max="100" inputmode="numeric" placeholder="e.g. 67" aria-label="Subject 6 percentage"></label>
+          </div>
+          <div class="calc-actions">
+            <button class="btn btn-secondary" type="button" id="addSubject">+ Add 7th subject</button>
+            <button class="btn btn-primary" type="button" id="calculate">Calculate APS</button>
+            <button class="text-button" type="button" id="reset">Clear marks</button>
+          </div>
+          <div class="result" id="result" aria-live="polite">
+            <span class="result-label">YOUR ESTIMATED APS</span>
+            <strong id="apsValue">—</strong>
+            <p id="resultText">Enter your marks and select Calculate APS.</p>
+          </div>
+        </div>
+      </div>
+      <p class="disclaimer"><b>Important:</b> This is a general estimate, not an official university APS. Universities and programmes can count subjects differently, include or exclude Life Orientation, use subject-specific requirements, or apply different point scales. Check the exact rules for your course on the university website before applying.</p>
+    </section>
+
+    <section class="section alt-section" id="bursaries">
+      <div class="section-heading">
+        <p class="eyebrow">02 / PLAN YOUR FUNDING</p>
+        <h2>Find bursaries and funding</h2>
+        <p>Funding rules change every year. Start with official sources and check eligibility, deadlines and required documents before applying.</p>
+      </div>
+      <div class="info-grid">
+        <article class="info-card"><span class="card-icon">🏛️</span><h3>Government funding</h3><p>Check whether you qualify for public funding and what documents are required.</p><a href="https://www.nsfas.org.za/" target="_blank" rel="noopener">Visit NSFAS official website ↗</a></article>
+        <article class="info-card"><span class="card-icon">📚</span><h3>University funding</h3><p>Look for financial aid, merit awards and faculty-specific opportunities at your institution.</p><a href="https://www.uj.ac.za/" target="_blank" rel="noopener">Visit UJ official website ↗</a></article>
+        <article class="info-card"><span class="card-icon">🌍</span><h3>International students</h3><p>Check nationality rules carefully. Some South African funding programmes are limited to citizens or permanent residents.</p><a href="https://www.dhet.gov.za/" target="_blank" rel="noopener">Visit DHET official website ↗</a></article>
+      </div>
+      <div class="checklist">
+        <div><p class="eyebrow">GET READY BEFORE YOU APPLY</p><h3>Common documents to prepare</h3></div>
+        <ul><li>Certified ID or passport, as requested</li><li>Latest academic results</li><li>Proof of household income or unemployment, if required</li><li>Proof of residence, if required</li><li>Admission or application proof, if requested</li></ul>
+      </div>
+      <p class="disclaimer">Never pay someone who promises to secure a bursary. Use official application channels and confirm the closing date directly with the funder.</p>
+    </section>
+
+    <section class="section" id="universities">
+      <div class="section-heading">
+        <p class="eyebrow">03 / EXPLORE YOUR OPTIONS</p>
+        <h2>University guides</h2>
+        <p>Use these official websites to check programmes, admission requirements, application dates and fees.</p>
+      </div>
+      <div class="university-grid">
+        <a class="uni-card" href="https://www.uj.ac.za/" target="_blank" rel="noopener"><span class="uni-tag">JOHANNESBURG</span><h3>University of Johannesburg</h3><p>Programmes, applications and student support.</p><b>Official website ↗</b></a>
+        <a class="uni-card" href="https://www.up.ac.za/" target="_blank" rel="noopener"><span class="uni-tag">PRETORIA</span><h3>University of Pretoria</h3><p>Study options, admission and faculty information.</p><b>Official website ↗</b></a>
+        <a class="uni-card" href="https://www.tut.ac.za/" target="_blank" rel="noopener"><span class="uni-tag">TSHWANE</span><h3>Tshwane University of Technology</h3><p>Diplomas, degrees and application information.</p><b>Official website ↗</b></a>
+        <a class="uni-card" href="https://www.ul.ac.za/" target="_blank" rel="noopener"><span class="uni-tag">LIMPOPO</span><h3>University of Limpopo</h3><p>Programmes, admission and student information.</p><b>Official website ↗</b></a>
+        <a class="uni-card" href="https://www.unisa.ac.za/" target="_blank" rel="noopener"><span class="uni-tag">DISTANCE LEARNING</span><h3>University of South Africa</h3><p>Open and distance learning study options.</p><b>Official website ↗</b></a>
+        <a class="uni-card" href="https://www.wits.ac.za/" target="_blank" rel="noopener"><span class="uni-tag">JOHANNESBURG</span><h3>University of the Witwatersrand</h3><p>Degrees, entry requirements and applications.</p><b>Official website ↗</b></a>
+      </div>
+    </section>
+
+    <section class="section alt-section" id="applications">
+      <div class="section-heading">
+        <p class="eyebrow">04 / APPLY WITH CONFIDENCE</p>
+        <h2>How to apply to university</h2>
+        <p>Every university has its own process, but these steps are a useful starting point.</p>
+      </div>
+      <div class="steps">
+        <article><span>01</span><div><h3>Choose a course</h3><p>Check what the course teaches, where it is offered and what subjects it requires.</p></div></article>
+        <article><span>02</span><div><h3>Check admission requirements</h3><p>Compare your marks, APS and subject requirements with the official programme page.</p></div></article>
+        <article><span>03</span><div><h3>Prepare your documents</h3><p>Have your results and identity documents ready in the format the university requests.</p></div></article>
+        <article><span>04</span><div><h3>Apply through the official portal</h3><p>Complete the application carefully and save your reference number or confirmation.</p></div></article>
+        <article><span>05</span><div><h3>Track your application</h3><p>Check your email and applicant portal for updates, outstanding documents and offers.</p></div></article>
+      </div>
+    </section>
+
+    <section class="closing-cta">
+      <p class="eyebrow">YOUR FUTURE IS WORTH PLANNING</p>
+      <h2>One clear step at a time.</h2>
+      <p>Use official university and funder information to make informed decisions.</p>
+      <a class="btn btn-primary" href="#aps">Start with your APS</a>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner"><a class="brand footer-brand" href="#home"><span class="brand-mark">UH</span><span>University Helper <b>SA</b></span></a><p>Independent student guidance. Not affiliated with any university or funding organisation.</p><small>© <span id="year"></span> University Helper SA</small></div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
